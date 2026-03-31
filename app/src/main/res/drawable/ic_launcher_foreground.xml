@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Tomato Body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30c14.9,0 27,12.1 27,27s-12.1,27 -27,27s-27,-12.1 -27,-27S39.1,30 54,30z" />
+    <!-- Stem/Leaves -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,32l6,-10c-2,1 -4,2 -6,3c-2,-1 -4,-2 -6,-3l6,10z" />
+    <!-- Timer Detail (Negative space/Cutout) -->
+    <path
+        android:fillColor="#F44336"
+        android:pathData="M54,42c-8.3,0 -15,6.7 -15,15s6.7,15 15,15s15,-6.7 15,-15S62.3,42 54,42zM54,68c-6.1,0 -11,-4.9 -11,-11s4.9,-11 11,-11s11,4.9 11,11S60.1,68 54,68z" />
+    <path
+        android:fillColor="#F44336"
+        android:pathData="M53,47h2v10h-2z" />
+</vector>
